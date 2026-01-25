@@ -12,10 +12,19 @@ Welcome to the OneList CTF Wall of Fame! This page recognizes the skilled revers
 ## 🥇 Full Completions (10/10 Flags)
 
 ### [Carlos Adriano](https://github.com/carlosadrianosj) - Full Completion ⭐
+
 **Completion Date**: October 2nd, 2025
 **Writeup**:
+
 - [Part 1: 8 Hours, 10 Minutes, 8 Flags](https://reverselabs.dev/blog/onelist-ctf-8-hours-10-minutes-8-flags)
 - [Part 2: Flags 6-7](https://reverselabs.dev/blog/onelist-ctf-flags-6-7-part-2)
+
+### [Guilherme Panobianco Ferrar](https://github.com/DRKn1ght) - Full Completion ⭐
+
+**Completion Date**: January 25, 2026
+**Writeup**:
+
+- [5 hours and 25 minutes, 10 Flags](https://github.com/DRKn1ght/OneList-CTF)
 
 **Completion Time**: ~9 hours
 **Notable Achievement**: First to complete all 10 flags! Also identified and reported a bug in flag 6.
@@ -30,7 +39,7 @@ Welcome to the OneList CTF Wall of Fame! This page recognizes the skilled revers
 
 ## 🥈 Partial Completions
 
-*Partial completions are still impressive! Every flag represents valuable learning.*
+_Partial completions are still impressive! Every flag represents valuable learning._
 
 <!-- Template for partial completions:
 ### [Participant Name](https://github.com/username) - X/10 Flags ⭐
@@ -45,27 +54,30 @@ Welcome to the OneList CTF Wall of Fame! This page recognizes the skilled revers
 We recognize excellence in various categories:
 
 ### 📚 Educational Excellence
-*Best writeups that help others learn*
+
+_Best writeups that help others learn_
 
 - **Most Comprehensive**: [Carlos Adriano](https://github.com/carlosadrianosj) - Detailed two-part writeup covering all 10 flags
 - **Best Beginner Guide**: TBD
 - **Most Creative Approach**: TBD
 
 ### 🔧 Tool Masters
-*Recognition for innovative tool usage or custom solutions*
+
+_Recognition for innovative tool usage or custom solutions_
 
 - **Best Custom Tooling**: TBD
 - **Most Creative Solution**: TBD
 - **Tool Innovation**: TBD
 
 ### 🐛 Bug Hunters
-*Recognition for identifying and reporting issues*
+
+_Recognition for identifying and reporting issues_
 
 - [Carlos Adriano](https://github.com/carlosadrianosj) - Identified bug in flag 6
 
 ## 💬 Community Feedback
 
-*"What participants are saying about OneList CTF..."*
+_"What participants are saying about OneList CTF..."_
 
 <!-- Template for feedback:
 > "This CTF was an excellent progression from basic to advanced techniques. The dynamic analysis flags really challenged my understanding of Android internals."
@@ -80,4 +92,4 @@ Every submission helps improve the challenge and builds the community knowledge 
 
 ---
 
-*This wall is updated regularly as new submissions are received. Keep checking back to see the growing community of skilled reverse engineers!*
+_This wall is updated regularly as new submissions are received. Keep checking back to see the growing community of skilled reverse engineers!_
