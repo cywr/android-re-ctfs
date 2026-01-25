@@ -19,15 +19,17 @@ Welcome to the OneList CTF Wall of Fame! This page recognizes the skilled revers
 - [Part 1: 8 Hours, 10 Minutes, 8 Flags](https://reverselabs.dev/blog/onelist-ctf-8-hours-10-minutes-8-flags)
 - [Part 2: Flags 6-7](https://reverselabs.dev/blog/onelist-ctf-flags-6-7-part-2)
 
+**Completion Time**: ~9 hours
+**Notable Achievement**: First to complete all 10 flags! Also identified and reported a bug in flag 6.
+
 ### [Guilherme Panobianco Ferrar](https://github.com/DRKn1ght) - Full Completion ⭐
 
 **Completion Date**: January 25, 2026
 **Writeup**:
 
-- [5 hours and 25 minutes, 10 Flags](https://github.com/DRKn1ght/OneList-CTF)
+- [10 Flags](https://github.com/DRKn1ght/OneList-CTF)
 
-**Completion Time**: ~9 hours
-**Notable Achievement**: First to complete all 10 flags! Also identified and reported a bug in flag 6.
+**Completion Time**: 5 hours and 25 minutes
 
 <!-- Template for full completions:
 ### [Participant Name](https://github.com/username) - Full Completion ⭐
